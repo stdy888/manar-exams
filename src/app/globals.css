@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-border: var(--border);
+  --color-brand-purple: #8B5CF6;
+  --color-brand-violet: #A855F7;
+  --color-brand-burgundy: #6B2F3A;
+  --color-brand-silver: var(--silver);
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-info: #3B82F6;
+  --font-sans: "Thmanyah Sans", system-ui, sans-serif;
+}
+
+:root {
+  --bg: #0B0B10;
+  --fg: #F5F5F7;
+  --surface: #16161E;
+  --surface-raised: #1F1F2A;
+  --border: #2C2C38;
+  --silver: #C0C0C8;
+}
+
+html.light {
+  --bg: #FAFAFB;
+  --fg: #111114;
+  --surface: #FFFFFF;
+  --surface-raised: #F3F3F7;
+  --border: #E5E5EC;
+  --silver: #6B6B7B;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Thmanyah Sans", system-ui, sans-serif;
+  transition: background-color 0.2s, color 0.2s;
+}
+::selection { background: #8B5CF6; color: #fff; }
+
+@layer components {
+  .gradient-brand {
+    background-image: linear-gradient(135deg, #8B5CF6 0%, #A855F7 50%, #6B2F3A 100%);
+  }
+  .gradient-brand-text {
+    background-image: linear-gradient(135deg, #8B5CF6 0%, #A855F7 50%, #6B2F3A 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}

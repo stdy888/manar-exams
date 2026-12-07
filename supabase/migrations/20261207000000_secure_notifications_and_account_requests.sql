@@ -1,0 +1,15 @@
+-- ============================================================
+-- DEPRECATED MIGRATION
+-- ============================================================
+-- This migration is NOT applied. Do NOT execute.
+-- Database schema is managed manually by the owner.
+--
+-- Applied manually on 2026-12-07:
+--   - teacher_requests: 21 columns
+--   - profiles_role_check allows: platform_admin, teacher, pending_teacher_setup
+--   - teacher_requests_status_check allows: pending, processing, approved, rejected
+--   - RLS: 4 policies on teacher_requests, 4 on notifications
+--   - GRANTs: authenticated full access, anon INSERT on teacher_requests
+--   - trigger update_updated_at on 14 tables
+--
+-- For schema changes, coordinate with owner first.
